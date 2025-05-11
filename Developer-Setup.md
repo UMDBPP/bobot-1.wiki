@@ -11,11 +11,22 @@ The benefit of dual-booting is that it allows you operating system to take full 
 
 If you're going to do this, follow any instruction you find online to do so!
 
+
 ### Virtual Machine (recommended for beginners)
 Virtual machines are a downloadable application (like a video game) that lets you run a whole separate computer at the same time as your host computer. This allows you to pretty much download whatever operating system you want to your host machine without the consequences or long-term commitment dual booting might bring. 
 
 The benefit of virtual machines is that you can have as many as you want, screw up the file system as many times as you want, or download/delete critical files whenever, and as long as all your important stuff is saved (preferably to Git), you can simply delete the VM and install a new one! (not the VM provided, the install operating system).
 
 If you're going to do this, we recommended oracle virtualbox VM: https://www.virtualbox.org/
+
+
+## Installing ROS
+BOBOT-1 utilized the Robot Operating System (ROS) to run and manage it's robot stuff - specifically it uses ROS 2 Jazzy Jalisco:
+
+You can use this website to install ROS 2: https://foxglove.dev/blog/installing-ros2-humble-on-ubuntu
+- NOTE: CHANGE THE VERSION FROM HUMBLE TO JAZZY (very easy, just change anywhere it says "humble" to "jazzy")
+
+Or, you can run the bobot_kickstarter.sh file found in the top-level directoy of the BOBOT-1 file system. This should install all of the 
+ROS stuff you need!
 
 
